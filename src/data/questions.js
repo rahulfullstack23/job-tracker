@@ -1,0 +1,22 @@
+export const questions = [
+  { id: "r1", topic: "React", question: "What is React?", answer: "React is a JavaScript library for building user interfaces using reusable components." },
+  { id: "r2", topic: "React", question: "What is the difference between props and state?", answer: "Props are read-only values passed from a parent. State is data managed by a component that can change and trigger a render." },
+  { id: "r3", topic: "React", question: "What does useEffect do?", answer: "useEffect synchronizes a component with external systems, such as an API or subscription. Dependencies control when it runs; cleanup releases resources." },
+  { id: "r4", topic: "React", question: "Why use Context API?", answer: "Context shares values such as authentication or theme between components without manually passing props through every level." },
+  { id: "r5", topic: "React", question: "What is a controlled component?", answer: "A controlled input gets its value from React state and updates that state through onChange." },
+  { id: "r6", topic: "React", question: "Why are keys needed in lists?", answer: "Stable keys help React identify list items across updates, so it can preserve the correct component identity." },
+  { id: "j1", topic: "JavaScript", question: "What is a closure?", answer: "A closure lets a function remember variables from its lexical scope even after the outer function has returned." },
+  { id: "j2", topic: "JavaScript", question: "What is async/await?", answer: "async/await is syntax for working with promises. await pauses the async function until the promise settles." },
+  { id: "j3", topic: "JavaScript", question: "What is the difference between map and filter?", answer: "map transforms each array item; filter returns only items that match a condition." },
+  { id: "j4", topic: "JavaScript", question: "What is the event loop?", answer: "The event loop coordinates the call stack and task queues so asynchronous callbacks can run when the stack is available." },
+  { id: "j5", topic: "JavaScript", question: "What is localStorage?", answer: "Browser storage that persists string key-value pairs across page reloads. Do not store passwords or sensitive data in it." },
+  { id: "h1", topic: "HTML/CSS", question: "What is semantic HTML?", answer: "Semantic elements describe their purpose, such as header, nav, main and button, which helps accessibility." },
+  { id: "h2", topic: "HTML/CSS", question: "Flexbox vs Grid?", answer: "Flexbox primarily lays out content along one dimension; Grid is designed for rows and columns together." },
+  { id: "h3", topic: "HTML/CSS", question: "What is a media query?", answer: "A media query conditionally applies CSS based on characteristics such as the viewport width." },
+  { id: "a1", topic: "API & Git", question: "What are common HTTP methods?", answer: "GET reads data, POST creates or processes it, PUT replaces it, PATCH partially updates it, and DELETE removes it." },
+  { id: "a2", topic: "API & Git", question: "How do you handle API errors?", answer: "Use try/catch, check response.ok, and show a clear loading or error state in the UI." },
+  { id: "a3", topic: "API & Git", question: "Git vs GitHub?", answer: "Git is a version control system; GitHub hosts Git repositories and supports collaboration." },
+  { id: "hr1", topic: "HR", question: "Tell me about yourself.", answer: "Introduce your education, relevant skills, one or two projects, and the role you are looking for. Keep it to about one minute." },
+  { id: "hr2", topic: "HR", question: "Why should we hire you?", answer: "Connect your relevant skills, learning mindset and practical projects to the requirements of the job. Give a real example." },
+  { id: "hr3", topic: "HR", question: "Describe a challenge in a project.", answer: "Explain the situation, your task, the action you personally took and the result. Be honest about what you learned." }
+];

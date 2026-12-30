@@ -1,0 +1,64 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "jobs": {
+          "$jobId": {
+            ".validate": "newData.hasChildren(['company', 'role', 'status', 'appliedDate'])",
+            "company": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 120"
+            },
+            "role": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 120"
+            },
+            "status": {
+              ".validate": "newData.val() === 'Applied' || newData.val() === 'Shortlisted' || newData.val() === 'Interviewing' || newData.val() === 'Offer' || newData.val() === 'Rejected'"
+            },
+            "appliedDate": {
+              ".validate": "newData.isString() && newData.val().length === 10"
+            },
+            "interviewDate": {
+              ".validate": "newData.isString() && newData.val().length <= 16"
+            },
+            "followUpDate": {
+              ".validate": "newData.isString() && newData.val().length <= 10"
+            },
+            "location": {
+              ".validate": "newData.isString() && newData.val().length <= 120"
+            },
+            "source": {
+              ".validate": "newData.isString() && newData.val().length <= 100"
+            },
+            "link": {
+              ".validate": "newData.isString() && newData.val().length <= 500"
+            },
+            "notes": {
+              ".validate": "newData.isString() && newData.val().length <= 2000"
+            },
+            "$other": { ".validate": false }
+          }
+        },
+        "profile": {
+          ".validate": "newData.hasChild('name')",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length <= 80"
+          },
+          "targetRole": {
+            ".validate": "newData.isString() && newData.val().length <= 120"
+          },
+          "location": {
+            ".validate": "newData.isString() && newData.val().length <= 120"
+          },
+          "$other": { ".validate": false }
+        },
+        "checklist": { "$item": { ".validate": "newData.isBoolean()" } },
+        "prepared": { "$item": { ".validate": "newData.isBoolean()" } },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}
